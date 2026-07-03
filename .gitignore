@@ -1,0 +1,7 @@
+# Secrets Salesforce JWT — ne jamais committer les certificats/clés générés
+salesforce-jwt/*.key
+salesforce-jwt/*.crt
+salesforce-jwt/*.pem
+*.key
+*.crt
+*.pem
